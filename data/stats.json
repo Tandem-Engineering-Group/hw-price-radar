@@ -3,10 +3,10 @@
   "floor": 2299.0,
   "floor90": 3799.0,
   "median90": 3879.0,
-  "trend_month": -472.8,
+  "trend_month": -506.03,
   "proj30": {
-   "date": "2027-01-01",
-   "price": 3486.2
+   "date": "2027-01-02",
+   "price": 3452.97
   },
   "references": {
    "launch_price": 2299
@@ -14,8 +14,8 @@
  },
  "rtx-pro-5000-48": {
   "floor": 4199.0,
-  "floor90": 4499.99,
-  "median90": 4799.99,
+  "floor90": 4799.99,
+  "median90": 4914.99,
   "trend_month": 114.05,
   "proj30": {
    "date": "2026-10-14",
@@ -47,10 +47,10 @@
   "floor": 4349.0,
   "floor90": 4349.0,
   "median90": 4349.0,
-  "trend_month": 20.57,
+  "trend_month": 30.42,
   "proj30": {
-   "date": "2027-01-01",
-   "price": 4819.57
+   "date": "2027-01-02",
+   "price": 4829.42
   }
  },
  "gmktec-evo-x2-128": {
@@ -59,7 +59,7 @@
   "median90": 3499.99,
   "trend_month": 0.0,
   "proj30": {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "price": 3499.99
   }
  },
@@ -69,7 +69,7 @@
   "median90": 3799.99,
   "trend_month": 0.0,
   "proj30": {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "price": 3799.99
   }
  },
