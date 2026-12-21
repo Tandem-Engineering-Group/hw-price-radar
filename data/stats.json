@@ -2,11 +2,11 @@
  "ms-s1-max-128": {
   "floor": 2299.0,
   "floor90": 3799.0,
-  "median90": 3919.0,
-  "trend_month": -1068.02,
+  "median90": 3959.0,
+  "trend_month": -1101.28,
   "proj30": {
-   "date": "2027-01-19",
-   "price": 2890.98
+   "date": "2027-01-20",
+   "price": 2857.72
   },
   "references": {
    "launch_price": 2299
@@ -47,10 +47,10 @@
   "floor": 4349.0,
   "floor90": 4349.0,
   "median90": 4349.0,
-  "trend_month": 148.42,
+  "trend_month": 149.47,
   "proj30": {
-   "date": "2027-01-19",
-   "price": 4747.42
+   "date": "2027-01-20",
+   "price": 4748.47
   }
  },
  "gmktec-evo-x2-128": {
@@ -59,7 +59,7 @@
   "median90": 3499.99,
   "trend_month": 0.0,
   "proj30": {
-   "date": "2027-01-19",
+   "date": "2027-01-20",
    "price": 3499.99
   }
  },
@@ -69,7 +69,7 @@
   "median90": 3799.99,
   "trend_month": 0.0,
   "proj30": {
-   "date": "2027-01-19",
+   "date": "2027-01-20",
    "price": 3799.99
   }
  },
