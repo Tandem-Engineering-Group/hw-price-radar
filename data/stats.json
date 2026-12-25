@@ -3,10 +3,10 @@
   "floor": 2299.0,
   "floor90": 3799.0,
   "median90": 3959.0,
-  "trend_month": -1201.47,
+  "trend_month": -1235.03,
   "proj30": {
-   "date": "2027-01-23",
-   "price": 2757.53
+   "date": "2027-01-24",
+   "price": 2723.97
   },
   "references": {
    "launch_price": 2299
@@ -47,10 +47,10 @@
   "floor": 4349.0,
   "floor90": 4349.0,
   "median90": 4349.0,
-  "trend_month": 151.87,
+  "trend_month": 152.44,
   "proj30": {
-   "date": "2027-01-23",
-   "price": 4750.87
+   "date": "2027-01-24",
+   "price": 4751.44
   }
  },
  "gmktec-evo-x2-128": {
@@ -59,7 +59,7 @@
   "median90": 3499.99,
   "trend_month": 0.0,
   "proj30": {
-   "date": "2027-01-23",
+   "date": "2027-01-24",
    "price": 3499.99
   }
  },
@@ -69,7 +69,7 @@
   "median90": 3799.99,
   "trend_month": 0.0,
   "proj30": {
-   "date": "2027-01-23",
+   "date": "2027-01-24",
    "price": 3799.99
   }
  },
